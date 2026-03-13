@@ -4,7 +4,7 @@ from skillsync import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', views.dashboard, name='dashboard'),
+    path('', views.dashboard, name='home'),
     path('register/', views.register, name='register'),
     path('login/', views.user_login, name='login'),
     path('logout/', views.user_logout, name='logout'),
@@ -17,5 +17,6 @@ urlpatterns = [
     path('contact/', views.contact, name='contact'),
     path('careers/', views.careers, name='careers'),
     path('privacy/', views.privacy, name='privacy'),
+    path('user_dashboard/', views.user_dashboard, name='user_dashboard'),
 
 ]
